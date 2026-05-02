@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mama Mexico | Arera Colony, Bhopal</title>
+  <meta
+    name="description"
+    content="A bold one-page site for Mama Mexico in Arera Colony, Bhopal built from the restaurant's live Zomato listing details and gallery photos."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Spline+Sans:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+  <style>
+    :root {
+      --cream: #fff9e7;
+      --paper: #f4eeda;
+      --paper-strong: #e8e2cf;
+      --ink: #1e1c10;
+      --muted: #56423e;
+      --terracotta: #9f402d;
+      --terracotta-bright: #e2725b;
+      --lime: #c1f100;
+      --pink: #ff508f;
+      --line: #1e1c10;
+      --max: 1180px;
+      --shadow-dark: 10px 10px 0 0 #1e1c10;
+      --shadow-pink: 10px 10px 0 0 #ff508f;
+      --shadow-lime: 10px 10px 0 0 #c1f100;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(255, 80, 143, 0.15), transparent 32%),
+        radial-gradient(circle at top right, rgba(193, 241, 0, 0.18), transparent 28%),
+        linear-gradient(180deg, #fff9e7 0%, #f7f0dc 100%);
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 249, 231, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 4px solid var(--line);
+    }
+
+    .nav-shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 18px 0;
+    }
+
+    .brand {
+      font-family: "Epilogue", sans-serif;
+      font-size: clamp(1.75rem, 3vw, 2.4rem);
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: -0.04em;
+      transform: rotate(-2deg);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-family: "Spline Sans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.82rem;
+    }
+
+    .nav-links a {
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 2px solid transparent;
+    }
+
+    .nav-links a:hover {
+      background: var(--lime);
+      border-color: var(--line);
+    }
+
+    .hero { padding: 48px 0 64px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      border: 3px solid var(--line);
+      background: var(--lime);
+      box-shadow: 6px 6px 0 0 var(--pink);
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transform: rotate(-2deg);
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: "Epilogue", sans-serif;
+      font-size: clamp(3.1rem, 9vw, 6.5rem);
+      line-height: 0.92;
+      letter-spacing: -0.06em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 .accent {
+      color: var(--terracotta);
+      text-shadow: 4px 4px 0 var(--pink);
+    }
+
+    .lead {
+      max-width: 640px;
+      margin: 20px 0 24px;
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 0 0 24px;
+    }
+
+    .chip {
+      padding: 10px 14px;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .button,
+    .button-ghost,
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: "Spline Sans", sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .button,
+    .button-ghost {
+      min-height: 54px;
+      padding: 0 20px;
+      border: 3px solid var(--line);
+      font-size: 0.92rem;
+    }
+
+    .button {
+      background: var(--terracotta-bright);
+      box-shadow: var(--shadow-lime);
+    }
+
+    .button-ghost {
+      background: #fff;
+      box-shadow: var(--shadow-pink);
+    }
+
+    .button:hover,
+    .button-ghost:hover {
+      transform: translate(4px, 4px);
+      box-shadow: 6px 6px 0 0 var(--line);
+    }
+
+    .visual-stack {
+      position: relative;
+      min-height: 540px;
+    }
+
+    .photo-main,
+    .photo-card,
+    .stat-sticker {
+      position: absolute;
+      overflow: hidden;
+      border: 4px solid var(--line);
+      background: #fff;
+    }
+
+    .photo-main {
+      inset: 18px 22px 58px 18px;
+      border-radius: 24px 24px 84px 24px;
+      transform: rotate(3deg);
+      box-shadow: var(--shadow-pink);
+    }
+
+    .photo-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-card {
+      width: min(44%, 220px);
+      right: 0;
+      bottom: 6px;
+      border-radius: 999px;
+      aspect-ratio: 1 / 1;
+      transform: rotate(-7deg);
+      box-shadow: var(--shadow-dark);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .stat-sticker {
+      left: 0;
+      top: 0;
+      padding: 18px 16px;
+      border-radius: 22px;
+      background: var(--lime);
+      transform: rotate(-8deg);
+      box-shadow: 8px 8px 0 0 var(--line);
+      text-align: center;
+    }
+
+    .stat-sticker strong {
+      display: block;
+      font-family: "Epilogue", sans-serif;
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .stat-sticker span {
+      display: block;
+      margin-top: 6px;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .ticker {
+      width: calc(100% + 24px);
+      margin-left: -12px;
+      margin-right: -12px;
+      padding: 16px 0;
+      border-top: 4px solid var(--line);
+      border-bottom: 4px solid var(--line);
+      background: var(--ink);
+      color: var(--lime);
+      overflow: hidden;
+      transform: rotate(-1deg);
+    }
+
+    .ticker-track {
+      display: inline-flex;
+      gap: 28px;
+      min-width: max-content;
+      padding-left: 28px;
+      font-family: "Epilogue", sans-serif;
+      font-size: clamp(1.1rem, 2vw, 1.6rem);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      animation: marquee 24s linear infinite;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    section.panel { padding: 64px 0 18px; }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-family: "Epilogue", sans-serif;
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 0.98;
+      text-transform: uppercase;
+      letter-spacing: -0.05em;
+    }
+
+    .section-head p {
+      margin: 0;
+      max-width: 520px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card,
+    .card {
+      padding: 26px;
+      border: 3px solid var(--line);
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 24px;
+      box-shadow: 10px 10px 0 0 rgba(30, 28, 16, 0.12);
+    }
+
+    .stat-card {
+      border-radius: 24px 24px 38px 24px;
+    }
+
+    .stat-card:nth-child(2) { transform: rotate(-1deg); }
+    .stat-card:nth-child(3) { transform: rotate(1deg); }
+
+    .stat-card strong {
+      display: block;
+      margin-bottom: 10px;
+      font-family: "Epilogue", sans-serif;
+      font-size: clamp(2rem, 3vw, 2.6rem);
+      line-height: 1;
+    }
+
+    .stat-card span {
+      display: block;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.86rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .stat-card p,
+    .card p,
+    .card li {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    .details-grid,
+    .menu-grid,
+    .visit-grid,
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-family: "Epilogue", sans-serif;
+      font-size: 1.7rem;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+    }
+
+    .fact-list,
+    .link-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .fact-list li,
+    .link-list li {
+      padding: 12px 0;
+      border-top: 1px solid rgba(30, 28, 16, 0.16);
+    }
+
+    .fact-list li:first-child,
+    .link-list li:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+
+    .gallery figure {
+      margin: 0;
+      position: relative;
+      overflow: hidden;
+      border: 4px solid var(--line);
+      background: #fff;
+    }
+
+    .gallery figure:first-child {
+      border-radius: 28px 28px 78px 28px;
+      box-shadow: var(--shadow-pink);
+      transform: rotate(-1deg);
+    }
+
+    .gallery figure:last-child {
+      border-radius: 78px 28px 28px 28px;
+      box-shadow: var(--shadow-lime);
+      transform: rotate(2deg);
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+    }
+
+    .gallery figcaption {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      padding: 10px 12px;
+      border: 2px solid var(--line);
+      background: rgba(255, 249, 231, 0.94);
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .menu-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 100%;
+    }
+
+    .menu-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 10px 14px;
+      border: 2px solid var(--line);
+      background: var(--pink);
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 6px 6px 0 0 var(--line);
+    }
+
+    .menu-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .link-pill {
+      min-height: 44px;
+      padding: 0 16px;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      font-size: 0.82rem;
+    }
+
+    .map-card {
+      overflow: hidden;
+      padding: 0;
+      background: #fff;
+    }
+
+    .map-card img {
+      width: 100%;
+      height: 100%;
+      min-height: 340px;
+      object-fit: cover;
+    }
+
+    .address-card {
+      background: var(--paper);
+      box-shadow: var(--shadow-dark);
+      transform: rotate(-2deg);
+    }
+
+    .address-line {
+      margin-bottom: 18px;
+      font-size: 1.06rem;
+      line-height: 1.75;
+      color: var(--ink);
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--terracotta);
+    }
+
+    .note {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.7;
+    }
+
+    footer { padding: 36px 0 52px; }
+
+    .footer-shell {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 4px solid var(--line);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 980px) {
+      .hero-grid,
+      .stats-grid,
+      .details-grid,
+      .menu-grid,
+      .visit-grid,
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-shell {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .visual-stack {
+        min-height: 460px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding-top: 28px; }
+      .container { width: min(calc(100% - 20px), var(--max)); }
+      .photo-main { inset: 24px 10px 74px 10px; }
+      .photo-card { width: 42%; }
+      .stat-sticker { padding: 14px 12px; }
+      .button,
+      .button-ghost { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="#top">Mama Mexico</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#details">Overview</a>
+        <a href="#gallery">Photos</a>
+        <a href="#menu">Menu</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Real listing data • Snapshot from May 2, 2026</div>
+          <h1>Bhopal's <span class="accent">Mama Mexico</span></h1>
+          <p class="lead">
+            A delivery-first Mexican spot in Arera Colony with a strong Zomato delivery score,
+            a late-night listing window, and a compact one-page menu. This build swaps the placeholder
+            cantina concept for the actual restaurant details and gallery assets published on the listing.
+          </p>
+          <div class="chip-row" aria-label="Quick facts">
+            <div class="chip">4.3 delivery rating</div>
+            <div class="chip">52 delivery ratings</div>
+            <div class="chip">Mexican cuisine</div>
+            <div class="chip">Delivery only</div>
+          </div>
+          <div class="cta-row">
+            <a
+              class="button"
+              href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/order"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Order on Zomato
+            </a>
+            <a class="button-ghost" href="tel:+916261818608">Call +91 62618 18608</a>
+          </div>
+        </div>
+
+        <div class="visual-stack" aria-hidden="true">
+          <div class="stat-sticker">
+            <strong>₹250</strong>
+            <span>For one order</span>
+          </div>
+          <div class="photo-main">
+            <img src="assets/mama-mexico-hero.jpg" alt="Main listing photo for Mama Mexico in Bhopal">
+          </div>
+          <div class="photo-card">
+            <img src="assets/mama-mexico-gallery.jpg" alt="Review gallery photo for Mama Mexico in Bhopal">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Arera Colony</span>
+        <span>12 noon - 12 midnight listed hours</span>
+        <span>Delivery only</span>
+        <span>Near Metro Plaza, Bittan Market</span>
+        <span>Mexican</span>
+        <span>4.3 delivery rating</span>
+        <span>Arera Colony</span>
+        <span>12 noon - 12 midnight listed hours</span>
+        <span>Delivery only</span>
+        <span>Near Metro Plaza, Bittan Market</span>
+      </div>
+    </div>
+
+    <section class="panel" id="details">
+      <div class="container">
+        <div class="section-head">
+          <h2>Listing Snapshot</h2>
+          <p>
+            These sections stay factual to the public Zomato listing instead of inventing a backstory,
+            dine-in program, or menu text that the source does not expose.
+          </p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <strong>4.3</strong>
+            <span>Delivery score</span>
+            <p>Zomato shows a strong delivery rating with 52 delivery ratings on the listing.</p>
+          </article>
+          <article class="stat-card">
+            <strong>0</strong>
+            <span>Dining ratings</span>
+            <p>The listing currently shows no dining ratings, which matches the delivery-only positioning.</p>
+          </article>
+          <article class="stat-card">
+            <strong>₹250</strong>
+            <span>Average spend</span>
+            <p>The published price point is approximately ₹250 for one order, exclusive of taxes and charges.</p>
+          </article>
+          <article class="stat-card">
+            <strong>12-12</strong>
+            <span>Listed hours</span>
+            <p>The live listing showed service from 12 noon to 12 midnight when this build was updated.</p>
+          </article>
+        </div>
+
+        <div class="details-grid">
+          <article class="card">
+            <h3>What We Can Verify</h3>
+            <ul class="fact-list">
+              <li><strong>Name:</strong> Mama Mexico</li>
+              <li><strong>Cuisine:</strong> Mexican</li>
+              <li><strong>Format:</strong> Delivery only</li>
+              <li><strong>Phone:</strong> +91 62618 18608</li>
+              <li><strong>Address:</strong> 12, Lower Ground Floor, Bittan Market, Near Metro Plaza, Arera Colony, Bhopal 462016</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Why This Build Looks Different</h3>
+            <p>
+              The old concept pages leaned on fictional dine-in, catering, and origin-story copy. The
+              current listing supports a tighter reality: Mexican delivery, a Bittan Market address, a
+              published phone number, two usable gallery images, and a single public menu sheet. This page
+              is structured around those real details.
+            </p>
+            <p class="note">
+              If you want a second pass, the next logical upgrade is pulling more real menu data from an
+              owner source or direct menu file rather than guessing dish names.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Actual Photos</h2>
+          <p>
+            Both images below are pulled from the restaurant's live Zomato presence rather than stock
+            placeholders.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure>
+            <img src="assets/mama-mexico-hero.jpg" alt="Actual restaurant image from the Mama Mexico Zomato listing">
+            <figcaption>Main listing image</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/mama-mexico-gallery.jpg" alt="Actual review photo from the Mama Mexico Zomato gallery">
+            <figcaption>User review photo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>Menu & Ordering</h2>
+          <p>
+            The public listing exposes a menu section, but not reliable text dishes in the page source.
+            This section keeps the menu honest and pushes to the live ordering surface.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="card menu-card">
+            <div>
+              <div class="menu-badge">One-page menu on Zomato</div>
+              <h3>Best current menu access</h3>
+              <p>
+                Zomato currently surfaces the menu as a single published sheet. Because the page source does
+                not expose dependable dish-by-dish text, the clean move is to route users to the live menu
+                and order flow instead of filling this page with made-up items.
+              </p>
+            </div>
+            <div class="menu-actions">
+              <a
+                class="link-pill"
+                href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/menu"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View live menu
+              </a>
+              <a
+                class="link-pill"
+                href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/order"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Start order
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Live Listing Links</h3>
+            <ul class="link-list">
+              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony" target="_blank" rel="noreferrer">Main restaurant page</a></li>
+              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/order" target="_blank" rel="noreferrer">Order online page</a></li>
+              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/menu" target="_blank" rel="noreferrer">Menu page</a></li>
+              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/photos" target="_blank" rel="noreferrer">Photos page</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="visit">
+      <div class="container">
+        <div class="section-head">
+          <h2>Location & Contact</h2>
+          <p>
+            The address and map below are tied to the verified coordinates embedded in the restaurant listing.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <article class="card address-card">
+            <h3>Arera Colony, Bhopal</h3>
+            <div class="address-line">
+              <span class="label">Address</span>
+              12, Lower Ground Floor, Bittan Market,<br>
+              Near Metro Plaza, Arera Colony,<br>
+              Bhopal 462016
+            </div>
+            <div class="address-line">
+              <span class="label">Phone</span>
+              <a href="tel:+916261818608">+91 62618 18608</a>
+            </div>
+            <div class="address-line">
+              <span class="label">Listing hours captured</span>
+              12 noon - 12 midnight
+            </div>
+            <div class="cta-row">
+              <a
+                class="button"
+                href="https://www.google.com/maps/dir/?api=1&destination=23.2172477000,77.4299153000"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Get directions
+              </a>
+              <a
+                class="button-ghost"
+                href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/photos"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View photo set
+              </a>
+            </div>
+            <p class="note">
+              The live source also marks the restaurant as delivery only, so this section is framed around
+              discovery, contact, and ordering rather than dine-in bookings.
+            </p>
+          </article>
+
+          <article class="card map-card">
+            <img src="assets/mama-mexico-map.png" alt="Static map for Mama Mexico in Arera Colony, Bhopal">
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-shell">
+      <div>Mama Mexico • Arera Colony, Bhopal</div>
+      <div>Photos and listing details sourced from Zomato, captured on May 2, 2026.</div>
+    </div>
+  </footer>
+</body>
+</html>
