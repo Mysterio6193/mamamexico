@@ -474,6 +474,339 @@
       min-height: 100%;
     }
 
+    .menu-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.6fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .menu-browser {
+      display: grid;
+      gap: 22px;
+    }
+
+    .menu-toolbar {
+      display: grid;
+      gap: 14px;
+      padding: 22px;
+      border: 3px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 10px 10px 0 0 rgba(30, 28, 16, 0.12);
+    }
+
+    .menu-search {
+      width: 100%;
+      min-height: 52px;
+      padding: 0 16px;
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      font: inherit;
+      color: var(--ink);
+    }
+
+    .menu-search:focus {
+      outline: 3px solid rgba(159, 64, 45, 0.24);
+      outline-offset: 2px;
+    }
+
+    .menu-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .menu-pills button {
+      min-height: 38px;
+      padding: 0 14px;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .menu-pills button.active {
+      background: var(--lime);
+    }
+
+    .menu-groups {
+      display: grid;
+      gap: 18px;
+    }
+
+    .menu-group {
+      padding: 22px;
+      border: 3px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 10px 10px 0 0 rgba(30, 28, 16, 0.12);
+    }
+
+    .menu-group-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .menu-group-head h3 {
+      margin: 0;
+      font-family: "Epilogue", sans-serif;
+      font-size: 1.6rem;
+      line-height: 1;
+      text-transform: uppercase;
+      letter-spacing: -0.04em;
+    }
+
+    .menu-count {
+      color: var(--muted);
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .menu-items {
+      display: grid;
+      gap: 12px;
+    }
+
+    .menu-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px;
+      align-items: center;
+      padding: 16px;
+      border: 2px solid rgba(30, 28, 16, 0.18);
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    .menu-item-name {
+      margin: 0 0 8px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .menu-item-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .menu-tag,
+    .menu-price {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 0 10px;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .menu-tag.veg {
+      background: #ebffef;
+      color: #267e3e;
+    }
+
+    .menu-tag.non-veg {
+      background: #fff0ef;
+      color: #a33f28;
+    }
+
+    .menu-tag.drink {
+      background: #eef8ff;
+      color: #2a6aa3;
+    }
+
+    .menu-price {
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .menu-action {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-button,
+    .add-button {
+      border: 2px solid var(--line);
+      background: #fff;
+      cursor: pointer;
+      font-family: "Spline Sans", sans-serif;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .qty-button {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      font-size: 1rem;
+    }
+
+    .add-button {
+      min-height: 38px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--terracotta-bright);
+      letter-spacing: 0.05em;
+      font-size: 0.74rem;
+    }
+
+    .qty-readout {
+      min-width: 26px;
+      text-align: center;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+
+    .cart-panel {
+      position: sticky;
+      top: 104px;
+      display: grid;
+      gap: 18px;
+      padding: 22px;
+      border: 3px solid var(--line);
+      border-radius: 28px;
+      background: var(--paper);
+      box-shadow: var(--shadow-dark);
+    }
+
+    .cart-panel h3 {
+      margin: 0;
+      font-family: "Epilogue", sans-serif;
+      font-size: 1.75rem;
+      line-height: 1;
+      text-transform: uppercase;
+      letter-spacing: -0.05em;
+    }
+
+    .cart-subtitle {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: 0.95rem;
+    }
+
+    .cart-items {
+      display: grid;
+      gap: 10px;
+    }
+
+    .cart-empty {
+      margin: 0;
+      padding: 18px;
+      border: 2px dashed rgba(30, 28, 16, 0.28);
+      border-radius: 18px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.8);
+    }
+
+    .cart-item {
+      display: grid;
+      gap: 6px;
+      padding: 14px;
+      border: 2px solid rgba(30, 28, 16, 0.16);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.9);
+    }
+
+    .cart-item-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .cart-item-name {
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .cart-item-total,
+    .cart-summary strong {
+      font-family: "Spline Sans", sans-serif;
+      font-weight: 700;
+    }
+
+    .cart-item-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cart-summary {
+      display: grid;
+      gap: 10px;
+      padding-top: 6px;
+      border-top: 2px solid rgba(30, 28, 16, 0.16);
+    }
+
+    .cart-summary-line {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .checkout-button,
+    .secondary-cart-button {
+      min-height: 52px;
+      border: 3px solid var(--line);
+      border-radius: 18px;
+      font-family: "Spline Sans", sans-serif;
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .checkout-button {
+      background: var(--terracotta-bright);
+      box-shadow: var(--shadow-lime);
+    }
+
+    .secondary-cart-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      box-shadow: 8px 8px 0 0 var(--pink);
+    }
+
+    .checkout-button:disabled {
+      cursor: not-allowed;
+      opacity: 0.55;
+      box-shadow: none;
+    }
+
+    .cart-note {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.88rem;
+    }
+
     .menu-badge {
       display: inline-flex;
       align-self: flex-start;
@@ -567,7 +900,8 @@
       .details-grid,
       .menu-grid,
       .visit-grid,
-      .gallery {
+      .gallery,
+      .menu-shell {
         grid-template-columns: 1fr;
       }
 
@@ -578,6 +912,10 @@
 
       .visual-stack {
         min-height: 460px;
+      }
+
+      .cart-panel {
+        position: static;
       }
     }
 
@@ -742,47 +1080,53 @@
       <div class="container">
         <div class="section-head">
           <h2>Menu & Ordering</h2>
-          <p>Browse the menu, place an order, or explore more from the restaurant.</p>
+          <p>Build your order here with the current Zomato menu, then continue to checkout.</p>
         </div>
 
-        <div class="menu-grid">
-          <article class="card menu-card">
-            <div>
-              <div class="menu-badge">Menu Available Online</div>
-              <h3>Order Online</h3>
-              <p>
-                Open the full menu, browse what is currently available, and place your order directly online.
-              </p>
-            </div>
-            <div class="menu-actions">
-              <a
-                class="link-pill"
-                href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/menu"
-                target="_blank"
-                rel="noreferrer"
+        <div class="menu-shell">
+          <div class="menu-browser">
+            <div class="menu-toolbar">
+              <div class="menu-badge">Real Menu From Zomato</div>
+              <input
+                class="menu-search"
+                id="menu-search"
+                type="search"
+                placeholder="Search burritos, bowls, fries, dips..."
+                aria-label="Search menu"
               >
-                View menu
-              </a>
-              <a
-                class="link-pill"
-                href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/order"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Start order
-              </a>
+              <div class="menu-pills" id="menu-pills" aria-label="Menu categories"></div>
             </div>
-          </article>
 
-          <article class="card">
-            <h3>Explore More</h3>
-            <ul class="link-list">
-              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony" target="_blank" rel="noreferrer">Restaurant page</a></li>
-              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/order" target="_blank" rel="noreferrer">Order online</a></li>
-              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/menu" target="_blank" rel="noreferrer">See menu</a></li>
-              <li><a href="https://www.zomato.com/bhopal/mama-mexico-arera-colony/photos" target="_blank" rel="noreferrer">See more photos</a></li>
-            </ul>
-          </article>
+            <div class="menu-groups" id="menu-groups"></div>
+          </div>
+
+          <aside class="cart-panel" aria-labelledby="cart-title">
+            <div>
+              <h3 id="cart-title">Your Order</h3>
+              <p class="cart-subtitle">Add dishes, adjust quantities, and continue to checkout when ready.</p>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+              <p class="cart-empty">Your cart is empty. Start with a burrito, bowl, fries, or dip.</p>
+            </div>
+
+            <div class="cart-summary">
+              <div class="cart-summary-line">
+                <span>Items</span>
+                <strong id="cart-count">0</strong>
+              </div>
+              <div class="cart-summary-line">
+                <span>Subtotal</span>
+                <strong id="cart-total">₹0</strong>
+              </div>
+            </div>
+
+            <button class="checkout-button" id="checkout-button" disabled>Proceed To Checkout</button>
+            <a class="secondary-cart-button" href="tel:+916261818608">Call To Order</a>
+            <p class="cart-note" id="cart-note">
+              Checkout continues on Zomato for address, delivery, and payment.
+            </p>
+          </aside>
         </div>
       </div>
     </section>
@@ -846,5 +1190,315 @@
       <div>Order online, call directly, or get directions.</div>
     </div>
   </footer>
+  <script>
+    const MENU_DATA = [
+      {
+        category: "Burritos",
+        items: [
+          { name: "The OG Burrito - Veg", price: 445.5 },
+          { name: "The OG Burrito - Chicken", price: 435.9545455 },
+          { name: "Chipotle Chief Burrito - Veg", price: 439.3636364 },
+          { name: "Chipotle Chief Burrito - Chicken", price: 429.8181818 },
+          { name: "Habanero Heat - Veg", price: 435.2727273 },
+          { name: "Habanero Heat - Chicken", price: 426.1818182 },
+          { name: "Chimichurri Fury - Veg", price: 425.7272727 },
+          { name: "Chimichurri Fury - Chicken", price: 416.1818182 },
+          { name: "Keema Klub - Veg", price: 359.1363636 },
+          { name: "Keema Klub - Non Veg", price: 457.3181818 }
+        ]
+      },
+      {
+        category: "Bowls",
+        items: [
+          { name: "OG Burrito Bowl - Veg", price: 393.4727273 },
+          { name: "OG Burrito Bowl - Chicken", price: 383.9272727 },
+          { name: "Chipotle Chief Bowl - Veg", price: 423.0181818 },
+          { name: "Chipotle Chief Bowl - Chicken", price: 413.4727273 },
+          { name: "Habanero Heat Bowl - Veg", price: 437.5636364 },
+          { name: "Habanero Heat Bowl - Chicken", price: 419.3818182 },
+          { name: "Chimichurri Fury Bowl - Veg", price: 345.7454545 },
+          { name: "Chimichurri Fury Bowl - Chicken", price: 336.2 }
+        ]
+      },
+      {
+        category: "Quesadillas & Enchiladas",
+        items: [
+          { name: "Golden Quesidilla - Veg", price: 323.4727273 },
+          { name: "Tex Mex Quesidilla - Paneer", price: 423.0181818 },
+          { name: "Tex Mex Quesidilla - Chicken", price: 414.8363636 },
+          { name: "Keema Qusidilla - Plant Protein", price: 275.7 },
+          { name: "Keema Qusidilla - Chicken", price: 337.0636364 },
+          { name: "Enchilada Rojas - Plant Protein", price: 320.7454545 },
+          { name: "Enchilada Rojas - Chicken", price: 357.5636364 }
+        ]
+      },
+      {
+        category: "Fries & Loaded Fries",
+        items: [
+          { name: "Pink Salted Fries", price: 115.7454545 },
+          { name: "Mint Punch Fries", price: 121.8818182 },
+          { name: "Magic Masala Fries", price: 123.2454545 },
+          { name: "Peri-Peri Fries", price: 127.2 },
+          { name: "Mexican Loaded Fries - Veg", price: 256.4272727 },
+          { name: "Mexican Loaded Fries - Non Veg", price: 305.5181818 },
+          { name: "Jungly Loaded Fries", price: 229.8363636 }
+        ]
+      },
+      {
+        category: "Nachos, Guac & Sides",
+        items: [
+          { name: "Guac & Chips - Veg", price: 488.2454545 },
+          { name: "Guac & Chips - Non Veg", price: 537.3363636 },
+          { name: "Guac Loaded Nachos", price: 654.8363636 },
+          { name: "Ragi Nachos with Dips", price: 654.8363636 }
+        ]
+      },
+      {
+        category: "Drinks",
+        items: [
+          { name: "Mexican Spiced Cola", price: 130.4363636 },
+          { name: "Sunrise Mint Cooler", price: 130.4363636 },
+          { name: "Kala Khatta Cooler", price: 130.4363636 }
+        ]
+      },
+      {
+        category: "Dips & Extras",
+        items: [
+          { name: "Garden Guac", price: 174.4727273 },
+          { name: "Spiced Beans", price: 174.4727273 },
+          { name: "Sour Cream", price: 174.4727273 },
+          { name: "House Mexican Dip", price: 174.4727273 },
+          { name: "Salsa Dip", price: 174.4727273 },
+          { name: "Nachos", price: 174.4727273 },
+          { name: "Ragi Nachos", price: 174.4727273 }
+        ]
+      }
+    ];
+
+    const ORDER_URL = "https://www.zomato.com/bhopal/mama-mexico-arera-colony/order";
+    const menuPills = document.getElementById("menu-pills");
+    const menuGroups = document.getElementById("menu-groups");
+    const menuSearch = document.getElementById("menu-search");
+    const cartItems = document.getElementById("cart-items");
+    const cartCount = document.getElementById("cart-count");
+    const cartTotal = document.getElementById("cart-total");
+    const checkoutButton = document.getElementById("checkout-button");
+    const cartNote = document.getElementById("cart-note");
+
+    let activeCategory = "All";
+    let searchQuery = "";
+    const cart = new Map();
+
+    const flattenItems = MENU_DATA.flatMap((group) =>
+      group.items.map((item) => ({ ...item, category: group.category }))
+    );
+
+    function priceLabel(value) {
+      return `₹${Math.round(value)}`;
+    }
+
+    function itemTypeLabel(name) {
+      const lower = name.toLowerCase();
+      if (lower.includes("veg") || lower.includes("paneer") || lower.includes("plant protein")) {
+        return { label: lower.includes("plant protein") ? "Plant Protein" : "Veg", className: "veg" };
+      }
+      if (lower.includes("chicken") || lower.includes("non veg")) {
+        return { label: "Non Veg", className: "non-veg" };
+      }
+      if (lower.includes("cola") || lower.includes("cooler")) {
+        return { label: "Drink", className: "drink" };
+      }
+      return { label: "Kitchen", className: "veg" };
+    }
+
+    function buildPills() {
+      const categories = ["All", ...MENU_DATA.map((group) => group.category)];
+      menuPills.innerHTML = categories
+        .map(
+          (category) =>
+            `<button type="button" class="${category === activeCategory ? "active" : ""}" data-category="${category}">${category}</button>`
+        )
+        .join("");
+
+      menuPills.querySelectorAll("button").forEach((button) => {
+        button.addEventListener("click", () => {
+          activeCategory = button.dataset.category;
+          renderMenu();
+          buildPills();
+        });
+      });
+    }
+
+    function renderMenu() {
+      const query = searchQuery.trim().toLowerCase();
+      const visibleGroups = MENU_DATA.map((group) => {
+        const items = group.items.filter((item) => {
+          const categoryMatch = activeCategory === "All" || group.category === activeCategory;
+          const searchMatch = !query || item.name.toLowerCase().includes(query);
+          return categoryMatch && searchMatch;
+        });
+        return { ...group, items };
+      }).filter((group) => group.items.length > 0);
+
+      if (!visibleGroups.length) {
+        menuGroups.innerHTML = `
+          <article class="menu-group">
+            <div class="menu-group-head">
+              <h3>No Matches</h3>
+            </div>
+            <p class="cart-subtitle">Try a different search term or switch to another category.</p>
+          </article>
+        `;
+        return;
+      }
+
+      menuGroups.innerHTML = visibleGroups
+        .map((group) => {
+          const itemsHtml = group.items
+            .map((item) => {
+              const tag = itemTypeLabel(item.name);
+              const quantity = cart.get(item.name)?.qty || 0;
+              return `
+                <article class="menu-item">
+                  <div>
+                    <p class="menu-item-name">${item.name}</p>
+                    <div class="menu-item-meta">
+                      <span class="menu-tag ${tag.className}">${tag.label}</span>
+                      <span class="menu-price">${priceLabel(item.price)}</span>
+                    </div>
+                  </div>
+                  <div class="menu-action">
+                    ${
+                      quantity > 0
+                        ? `
+                          <button class="qty-button" type="button" data-action="decrease" data-item="${item.name}">-</button>
+                          <span class="qty-readout">${quantity}</span>
+                          <button class="qty-button" type="button" data-action="increase" data-item="${item.name}">+</button>
+                        `
+                        : `<button class="add-button" type="button" data-action="add" data-item="${item.name}">Add</button>`
+                    }
+                  </div>
+                </article>
+              `;
+            })
+            .join("");
+
+          return `
+            <section class="menu-group">
+              <div class="menu-group-head">
+                <h3>${group.category}</h3>
+                <span class="menu-count">${group.items.length} items</span>
+              </div>
+              <div class="menu-items">${itemsHtml}</div>
+            </section>
+          `;
+        })
+        .join("");
+
+      menuGroups.querySelectorAll("[data-action]").forEach((button) => {
+        button.addEventListener("click", () => {
+          updateCart(button.dataset.item, button.dataset.action);
+        });
+      });
+    }
+
+    function updateCart(itemName, action) {
+      const item = flattenItems.find((entry) => entry.name === itemName);
+      if (!item) return;
+
+      const current = cart.get(itemName) || { ...item, qty: 0 };
+
+      if (action === "add" || action === "increase") {
+        current.qty += 1;
+        cart.set(itemName, current);
+      }
+
+      if (action === "decrease") {
+        current.qty -= 1;
+        if (current.qty <= 0) {
+          cart.delete(itemName);
+        } else {
+          cart.set(itemName, current);
+        }
+      }
+
+      renderMenu();
+      renderCart();
+    }
+
+    function renderCart() {
+      const entries = Array.from(cart.values());
+      const totalItems = entries.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = entries.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+      cartCount.textContent = String(totalItems);
+      cartTotal.textContent = priceLabel(subtotal);
+      checkoutButton.disabled = entries.length === 0;
+
+      if (!entries.length) {
+        cartItems.innerHTML = `<p class="cart-empty">Your cart is empty. Start with a burrito, bowl, fries, or dip.</p>`;
+        return;
+      }
+
+      cartItems.innerHTML = entries
+        .map(
+          (item) => `
+            <article class="cart-item">
+              <div class="cart-item-row">
+                <div class="cart-item-name">${item.name}</div>
+                <div class="cart-item-total">${priceLabel(item.price * item.qty)}</div>
+              </div>
+              <div class="cart-item-row">
+                <span>${priceLabel(item.price)} each</span>
+                <div class="cart-item-controls">
+                  <button class="qty-button" type="button" data-cart-action="decrease" data-item="${item.name}">-</button>
+                  <span class="qty-readout">${item.qty}</span>
+                  <button class="qty-button" type="button" data-cart-action="increase" data-item="${item.name}">+</button>
+                </div>
+              </div>
+            </article>
+          `
+        )
+        .join("");
+
+      cartItems.querySelectorAll("[data-cart-action]").forEach((button) => {
+        button.addEventListener("click", () => {
+          updateCart(button.dataset.item, button.dataset.cartAction);
+        });
+      });
+    }
+
+    async function checkout() {
+      const entries = Array.from(cart.values());
+      if (!entries.length) return;
+
+      const subtotal = entries.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const summary = [
+        "Mama Mexico order",
+        ...entries.map((item) => `${item.qty} x ${item.name} - ${priceLabel(item.price * item.qty)}`),
+        `Subtotal: ${priceLabel(subtotal)}`
+      ].join("\\n");
+
+      try {
+        await navigator.clipboard.writeText(summary);
+        cartNote.textContent = "Your order summary has been copied. Finish delivery address and payment on Zomato.";
+      } catch (error) {
+        cartNote.textContent = "Finish delivery address and payment on Zomato.";
+      }
+
+      window.open(ORDER_URL, "_blank", "noopener,noreferrer");
+    }
+
+    menuSearch.addEventListener("input", (event) => {
+      searchQuery = event.target.value;
+      renderMenu();
+    });
+
+    checkoutButton.addEventListener("click", checkout);
+
+    buildPills();
+    renderMenu();
+    renderCart();
+  </script>
 </body>
 </html>
